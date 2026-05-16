@@ -1,0 +1,6 @@
+{
+  "name": "BloomVerse",
+  "description": "A cinematic flower encyclopedia platform featuring interactive galleries, seasonal bloom calendars, AI-powered botanical matching, and relaxing floating petal animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
